@@ -1,0 +1,148 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Background */
+body {
+  background: linear-gradient(to right, #0a2342, #1e4e8c);
+  background-size: cover;
+  background-attachment: fixed;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: #ffffff;
+  text-align: center;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h2 {
+  color: #222;
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+/* Layout Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+/* Left Side - Form Box */
+.form-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 320px;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #4aa3ff;
+  box-shadow: 0 0 5px rgba(74, 163, 255, 0.5);
+}
+
+textarea {
+  height: 130px;
+  resize: none;
+}
+
+/* Save Button */
+#saveBtn {
+  width: 100%;
+  padding: 10px 0;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#saveBtn:hover {
+  background: #218838;
+}
+
+/* Right Side - Task List */
+.list-container {
+  background: rgba(255, 255, 255, 0.97);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 700px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  border-bottom: 2px solid #ccc;
+}
+
+th {
+  text-align: left;
+  padding-bottom: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+td {
+  padding: 15px 0;
+}
+
+/* Task Row */
+tr {
+  background: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  margin-top: 15px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+
